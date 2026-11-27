@@ -1,0 +1,3 @@
+**¿Por qué conviene utilizar callbacks en lugar de repetir una función completa para cada operación?**
+
+Conviene utilizar callbacks porque permiten reutilizar una misma función para realizar diferentes operaciones sin necesidad de repetir todo el código. Esto facilita el mantenimiento, reduce la duplicación y hace que el programa sea más organizado y flexible, ya que podemos pasar una función como parámetro para definir qué operación queremos ejecutar. De esta manera, se separan las responsabilidades y se puede modificar o agregar una operación sin tener que reescribir la función principal.

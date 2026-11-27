@@ -1,0 +1,23 @@
+{
+  "name": "pe-2026-portafolio-sesiones",
+  "version": "1.0.0",
+  "description": "Portafolio ejercicios de clases 10 a 26, mucho trabajo zzz",
+  "homepage": "https://github.com/Kcruz080492/pe-2026-portafolio-sesiones#readme",
+  "bugs": {
+    "url": "https://github.com/Kcruz080492/pe-2026-portafolio-sesiones/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kcruz080492/pe-2026-portafolio-sesiones.git"
+  },
+  "license": "ISC",
+  "author": "Cuco_David",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
